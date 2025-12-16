@@ -74,3 +74,8 @@ make
 cd Client/
 make
 ```
+
+---
+
+## Report
+Please refer report attached in this repository for High level System Overview and Performance Report
